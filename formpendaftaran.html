@@ -1,0 +1,65 @@
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Form Pendaftaran </title>
+        <style>
+            body {
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                background-color: rgb(85, 141, 108);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+            }
+            .container {
+                background-color: rgb(240, 222, 190);
+                padding: 20px;
+                border-radius: 10px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                width: 350px;
+            }
+            h2 {
+                text-align: center;
+            }
+            input, select, textarea {
+                width: 100%;
+                padding: 8px;
+                margin: 8px 0;
+                border-radius: 5%;
+                border: 1px solid #ccc;
+            }
+            button {
+                width: 100%;
+                padding: 10px;
+                background-color: 007bff;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor:pointer;
+            }
+            button:hover {
+                background-color: #0056b3;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2> Form Pendaftaran </h2>
+            <form>
+                <input type="text" name="Nama" placeholder="Masukan Nama kamu" required>
+                <input type="text" name="Nim" placeholder="Masukan Nim Kamu" required>
+                <input type="text" name="Jurusan" placeholder="Masukan jurusan kamu" required>
+
+            <div class="radio-group">
+                <label>Jenis Kelamin:</label><br>
+                <input type="radio" name="Jenis_Kelamin" value="Laki-Laki" required> Laki-Laki
+                <input type="radio" name="Jenis_Kelamin" value="Perempuan" required> Perempuan
+                </div>
+
+                <textarea name="Alamat" placeholder="Masukkan Alamat Kamu" required></textarea>
+                <button type="submit">Daftar</button>
+            </form>
+        </div>
+    </body>
+</html>
